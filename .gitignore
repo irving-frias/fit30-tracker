@@ -1,0 +1,203 @@
+
+# =========================================================
+# FIT30 - Git Ignore
+# Next.js + TypeScript + Supabase + Vercel
+# =========================================================
+
+# -------------------------
+# Dependencies
+# -------------------------
+node_modules/
+.pnp/
+.pnp.js
+.pnp.cjs
+.yarn/
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/versions/
+
+# -------------------------
+# Next.js
+# -------------------------
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+
+# -------------------------
+# Production builds
+# -------------------------
+/build
+/dist
+/.next
+/out
+
+# -------------------------
+# Vercel
+# -------------------------
+.vercel/
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.production
+.env.production.local
+.env.*.local
+!.env.example
+!.env.template
+
+# -------------------------
+# Secrets & credentials
+# -------------------------
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+service-account.json
+secrets.json
+secrets.*
+private-key.*
+private_key.*
+secret-key.*
+secret_key.*
+
+# -------------------------
+# Supabase
+# -------------------------
+.supabase/
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+supabase/.env.local
+
+# Keep migrations and configuration tracked
+!supabase/config.toml
+!supabase/migrations/
+!supabase/seed.sql
+!supabase/schema.sql
+
+# -------------------------
+# Logs
+# -------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+debug.log
+
+# -------------------------
+# Testing & Coverage
+# -------------------------
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+junit.xml
+
+# -------------------------
+# TypeScript
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# Cache
+# -------------------------
+.cache/
+.parcel-cache/
+.turbo/
+.temp/
+tmp/
+temp/
+
+# -------------------------
+# IDEs & Editors
+# -------------------------
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*.tmp
+*~
+
+# Emacs
+.#*
+\#*\#
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+._*
+
+# -------------------------
+# Local databases
+# -------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.patch
+*.diff
+
+# -------------------------
+# Generated assets
+# -------------------------
+generated/
+*.generated.*
+*.min.js
+*.min.css
+
+# -------------------------
+# Docker
+# -------------------------
+docker-compose.override.yml
+docker-compose.local.yml
+
+# -------------------------
+# Miscellaneous
+# -------------------------
+*.pid
+*.seed
+*.lock.tmp
+*.cache.json
+EOF
